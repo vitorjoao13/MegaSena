@@ -1,0 +1,27 @@
+Read Me Projeto MegaSena Java
+Este projeto é um programa simples em Java que simula o sorteio de 6 números da Mega-Sena utilizando geração aleatória.
+
+O programa utiliza a classe Random para gerar números automaticamente e exibe os resultados no terminal.
+
+Tecnologias Utilizadas
+
+Java
+
+Biblioteca padrão java.util.Random
+
+ Como Funciona
+
+O programa cria um objeto da classe Random
+
+Gera 6 números aleatórios
+
+Exibe cada número no terminal
+
+Utiliza um laço while para repetir o processo 6 vezes
+
+Como Executar:
+abra o cmd 
+Compile o programa usando:
+javac MegaSena.java
+Execute usando:
+java MegaSena
